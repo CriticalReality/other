@@ -1,0 +1,5 @@
+{"name":"Dream Trails","layers":[
+ {"effect":"trails","params":{"uPersist":0.88,"uHueDrift":0.03}},
+ {"effect":"glow","params":{"uThreshold":0.5}},
+ {"effect":"light_leak"}
+]}

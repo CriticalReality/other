@@ -1,0 +1,4 @@
+{"name":"Comic Book","layers":[
+ {"effect":"toon","params":{"uBands":4}},
+ {"effect":"halftone","params":{"uMode":0,"uSize":7},"opacity":0.55,"blend":2}
+]}

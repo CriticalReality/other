@@ -1,0 +1,6 @@
+{"name":"Neon Fox","layers":[
+ {"effect":"grade","params":{"uTemp":-0.2,"uVibrance":0.5}},
+ {"effect":"face_blush","params":{"uHue":0.9}},
+ {"effect":"face_ears","params":{"uHue":0.9}},
+ {"effect":"glow","params":{"uThreshold":0.7,"uIntensity":0.8}}
+]}

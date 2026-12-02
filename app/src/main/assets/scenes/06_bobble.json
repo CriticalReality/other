@@ -1,0 +1,5 @@
+{"name":"Bobble Head","layers":[
+ {"effect":"face_warp","params":{"uBulge":0.6}},
+ {"effect":"face_big_eyes","params":{"uStrength":0.35}},
+ {"effect":"face_halo"}
+]}

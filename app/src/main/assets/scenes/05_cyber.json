@@ -1,0 +1,6 @@
+{"name":"Cyber Ops","layers":[
+ {"effect":"duotone","params":{"uHueA":0.7,"uHueB":0.52}},
+ {"effect":"face_visor"},
+ {"effect":"rgb_split","params":{"uAmount":4}},
+ {"effect":"crt","params":{"uCurve":0.0,"uScan":0.35,"uMask":0.2}}
+]}

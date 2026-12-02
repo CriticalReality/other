@@ -1,0 +1,5 @@
+{"name":"Arcade CRT","layers":[
+ {"effect":"kuwahara","params":{"uRadius":2}},
+ {"effect":"pixel_roto","params":{"uPixel":5,"uPalette":6,"uDither":0.35}},
+ {"effect":"crt","params":{"uCurve":0.15,"uScan":0.5}}
+]}

@@ -1,0 +1,5 @@
+{"name":"Hologram","layers":[
+ {"effect":"classic","params":{"uMode":1}},
+ {"effect":"face_holo"},
+ {"effect":"glitch","params":{"uIntensity":0.2}}
+]}

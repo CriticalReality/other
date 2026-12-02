@@ -1,0 +1,5 @@
+{"name":"Laser Eyes","layers":[
+ {"effect":"grade","params":{"uTemp":0.5,"uFade":0.12}},
+ {"effect":"face_laser"},
+ {"effect":"glow","params":{"uThreshold":0.65,"uIntensity":1.4}}
+]}

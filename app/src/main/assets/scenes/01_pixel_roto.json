@@ -1,0 +1,4 @@
+{"name":"Pixel Roto","layers":[
+ {"effect":"kuwahara","params":{"uRadius":2.5,"uSat":1.1}},
+ {"effect":"pixel_roto","params":{"uPixel":6,"uPalette":0,"uLevels":5}}
+]}

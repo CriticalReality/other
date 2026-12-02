@@ -1,0 +1,4 @@
+{"name":"Terminal","layers":[
+ {"effect":"ascii","params":{"uMode":0}},
+ {"effect":"glow","params":{"uThreshold":0.4,"uIntensity":1}}
+]}

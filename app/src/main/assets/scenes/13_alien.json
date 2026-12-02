@@ -1,0 +1,4 @@
+{"name":"Alien","layers":[
+ {"effect":"face_alien"},
+ {"effect":"night_vision","params":{"uGain":1.4,"uScope":0.2},"opacity":0.35,"blend":3}
+]}

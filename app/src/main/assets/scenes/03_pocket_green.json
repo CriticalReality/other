@@ -1,0 +1,4 @@
+{"name":"Pocket Green","layers":[
+ {"effect":"pixel_roto","params":{"uPixel":7,"uPalette":2,"uDither":0.6,"uEdge":0.35}},
+ {"effect":"vignette","params":{"uAmount":0.35}}
+]}
